@@ -2,24 +2,7 @@ package MaPInJava;
 
 import java.util.HashMap;
 
-class Node
-{
-    int key;
-    int val;
-    Node left;
-    Node right;
 
-    Node(int key,int val)
-    {
-        this.key=key;
-        this.val=val;
-        this.left=null;
-        this.right=null;
-    }
-    Node()
-    {
-    }
-}
 
 
 public class LRUDLLHashMapImp {

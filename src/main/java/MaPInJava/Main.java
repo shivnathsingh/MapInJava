@@ -6,7 +6,7 @@ public class Main
 
 
 
-    public static void main(String argd[])
+    public static void main(String argd[]) throws Exception
     {
         //  ======= first non repeating character
 
@@ -58,16 +58,46 @@ public class Main
 
         //LRUCache cache = new LRUCache(2);
 
-        LRUDLLHashMapImp cache = new LRUDLLHashMapImp(2);
-        cache.put(1, 1);
-        cache.put(2, 2);
-        System.out.println(cache.get(1)) ;   //→ returns 1
-        cache.put(3, 3);// → removes key 2
-        System.out.println(cache.get(2)) ;   // → returns -1
-        cache.put(4, 4); //→ removes key 1
-        System.out.println(cache.get(1)) ;  // → returns -1
-        System.out.println(cache.get(3)) ;   // → returns 3
-        System.out.println(cache.get(4)) ;   // → returns 4
+        LRUwithttl cache = new LRUwithttl(5);
+//        cache.put(1, 1);
+//        cache.put(2, 2);
+//        System.out.println(cache.get(1)) ;   //→ returns 1
+//        cache.put(3, 3);// → removes key 2
+//        System.out.println(cache.get(2)) ;   // → returns -1
+//        cache.put(4, 4); //→ removes key 1
+//        System.out.println(cache.get(1)) ;  // → returns -1
+//        System.out.println(cache.get(3)) ;   // → returns 3
+//        System.out.println(cache.get(4)) ;   // → returns 4
+
+        cache.put(1,1);
+        cache.put(2,2);
+        cache.put(3,3);
+        cache.put(4,4);
+        cache.put(5,5);
+
+        System.out.println(cache.get(4)) ;
+        System.out.println(cache.get(5)) ;
+        System.out.println(cache.get(1)) ;
+        System.out.println(cache.get(2)) ;
+        System.out.println(cache.get(3)) ;
+
+        Thread.sleep(8000);
+
+        System.out.println(cache.get(5)) ;
+        System.out.println(cache.get(1)) ;
+
+        Thread.sleep(4000);
+        System.out.println(cache.get(4)) ;
+        System.out.println(cache.get(5)) ;
+        System.out.println(cache.get(1)) ;
+        System.out.println(cache.get(2)) ;
+        System.out.println(cache.get(3)) ;
+
+
+
+
+
+
 
 
 

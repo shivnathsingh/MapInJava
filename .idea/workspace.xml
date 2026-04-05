@@ -5,11 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4b8e7205-d7fa-4f70-b469-8eb5a0c9421f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/LRUDLLHashMapImp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/LRUwithttl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/Node.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/LinkedHashMap/FirstNonRepeatingCharacter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/FirstNonRepeatingCharacter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/LinkedHashMap/LRUCache.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/LRUCache.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/LinkedHashMap/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/MaPInJava/LRUDLLHashMapImp.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/LRUDLLHashMapImp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/MaPInJava/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,7 +52,7 @@
     "Application.Main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "LinkedHashMap",
+    "git-widget-placeholder": "LRUwithTTL",
     "kotlin-language-version-configured": "true",
     "onboarding.tips.debug.path": "C:/Users/Dell/Desktop/ScalerAcademy/CapstoneProject_2024_Batch/MapInJava/src/main/java/org/example/Main.java"
   }
