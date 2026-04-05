@@ -1,6 +1,4 @@
-package LinkedHashMap;
-
-import java.util.LinkedHashMap;
+package MaPInJava;
 
 public class Main
 {
@@ -58,8 +56,9 @@ public class Main
 
         // Below code is to call LRUCache
 
-        LRUCache cache = new LRUCache(2);
+        //LRUCache cache = new LRUCache(2);
 
+        LRUDLLHashMapImp cache = new LRUDLLHashMapImp(2);
         cache.put(1, 1);
         cache.put(2, 2);
         System.out.println(cache.get(1)) ;   //→ returns 1
@@ -69,6 +68,7 @@ public class Main
         System.out.println(cache.get(1)) ;  // → returns -1
         System.out.println(cache.get(3)) ;   // → returns 3
         System.out.println(cache.get(4)) ;   // → returns 4
+
 
 
 
