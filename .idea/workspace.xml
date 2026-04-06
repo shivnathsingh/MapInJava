@@ -5,11 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4b8e7205-d7fa-4f70-b469-8eb5a0c9421f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/LRUwithttl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/Node.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/TreeMapInJava/TreeMapComparator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/TreeMapInJava/TreeMapExample.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/MaPInJava/LRUDLLHashMapImp.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/LRUDLLHashMapImp.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/MaPInJava/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/MaPInJava/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,14 +48,15 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.Main.executor": "Run",
+    "Application.TreeMapExample.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "LRUwithTTL",
+    "git-widget-placeholder": "treemap",
     "kotlin-language-version-configured": "true",
     "onboarding.tips.debug.path": "C:/Users/Dell/Desktop/ScalerAcademy/CapstoneProject_2024_Batch/MapInJava/src/main/java/org/example/Main.java"
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Application.TreeMapExample">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="MaPInJava.Main" />
       <module name="MapInJava" />
@@ -71,8 +70,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="TreeMapExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="TreeMapInJava.TreeMapExample" />
+      <module name="MapInJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="TreeMapInJava.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.TreeMapExample" />
         <item itemvalue="Application.Main" />
       </list>
     </recent_temporary>
